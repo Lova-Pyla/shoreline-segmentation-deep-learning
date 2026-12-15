@@ -43,6 +43,10 @@ Reproducibility
 
 The implementation is provided to support research reproducibility. Please refer to the source code for the model configuration, training procedure, and evaluation settings.
 
+Original Research Notebook
+
+The `Notebooks/` directory contains the original experimental implementation of STPBNet. The notebook retains the original module and variable names used during model development, which may differ from the terminology adopted in the manuscript. These naming differences do not indicate changes to the underlying architecture or computational operations.
+
 Citation
 
 The corresponding research article citation will be added upon publication.
