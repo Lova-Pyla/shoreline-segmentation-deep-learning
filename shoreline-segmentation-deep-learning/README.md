@@ -57,3 +57,5 @@ Experiments were conducted using two publicly available datasets:
 Both datasets use binary land–water masks. The datasets are not included in this repository and must be obtained from their respective original sources.
 
 For shoreline metric calculations, use the corresponding spatial resolution: 10 m/pixel for Sentinel-1 and 30 m/pixel for YTU-WaterNet.
+
+Implementation Note: The repository includes the original Jupyter notebook containing the complete experimental workflow and an organized implementation of the proposed STPBNet architecture. The module names in the organized implementation follow the terminology used in the manuscript. Both implementations represent the same architectural operations.
