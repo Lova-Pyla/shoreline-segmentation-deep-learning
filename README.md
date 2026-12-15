@@ -49,5 +49,11 @@ The `Notebooks/` directory contains the original experimental implementation of 
 
 Citation
 
-The corresponding research article citation will be added upon publication.
+If you use this implementation in your research, please acknowledge and cite the original research work.
+
+Manuscript status: Under review.
+
+The full bibliographic citation will be added following publication. Until then, please cite the software repository:
+
+Lova-Pyla. Deep Learning for Shoreline Segmentation. GitHub repository. https://github.com/Lova-Pyla/shoreline-segmentation-deep-learning
 
