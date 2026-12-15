@@ -47,3 +47,13 @@ Citation
 
 The corresponding research article citation will be added upon publication.
 
+Dataset Configuration
+
+Experiments were conducted using two publicly available datasets:
+
+- Sentinel-1 Sea–Land Segmentation V1.1: Images are provided as 512 × 512 patches with three replicated grayscale channels. The nominal spatial resolution is 10 m per pixel.
+- YTU-WaterNet: Images are provided as 512 × 512 patches using Landsat-8 OLI Blue (B2), Red (B4), and Near-Infrared (B5) bands. The nominal spatial resolution is 30 m per pixel.
+
+Both datasets use binary land–water masks. The datasets are not included in this repository and must be obtained from their respective original sources.
+
+For shoreline metric calculations, use the corresponding spatial resolution: 10 m/pixel for Sentinel-1 and 30 m/pixel for YTU-WaterNet.
